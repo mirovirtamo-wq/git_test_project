@@ -1,1 +1,1 @@
-print("Now I am somewhat familiar with Git")
+print("Now I am good with Git")
